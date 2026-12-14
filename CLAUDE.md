@@ -13,10 +13,10 @@ Niet in de repo vastgelegd.
 - LICENSE: Creative Commons BY-NC-ND 4.0, rechthebbende Communities Abroad.
 
 ## Techniek
-Plain HTML, CSS en JavaScript, geen build en geen pakketten. Lettertype Mulish via Google Fonts.
+Plain HTML, CSS en JavaScript, geen build en geen pakketten. Lettertype Mulish zelf gehost (fonts/, sinds 14-12-2026).
 
 ## Externe diensten en namen van omgevingsvariabelen
-Alleen Google Fonts en links naar https://www.infofrankrijk.com en https://www.nederlanders.fr. Geen omgevingsvariabelen.
+Alleen links naar https://www.infofrankrijk.com en https://www.nederlanders.fr. Geen omgevingsvariabelen.
 
 ## Hoe het live gaat
 Niet in de repo vastgelegd.
